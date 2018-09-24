@@ -2,58 +2,58 @@
 
 | Image | Name | Rarity | Description |
 | ----- | ---- | ------ | ----------- |
-| | Old Nail | Common | Perhaps it can be reforged... |
-| | Bottled Rain | Uncommon | Upon pickup, choose a card. This card will always Retain. |
-| | Crystal Statue | Uncommon | Gain 1 Energy at the start of each turn. Breaks after you take 20 unblocked Attack damage. |
-| | Cunning Disguise | Uncommon | Upon pickup, choose another character. On future Card Reward screens you have 1 additional card to choose from that will be from that character. |
-| | Duct Tape | Uncommon | Upon pickup, choose 2 cards and combine them. |
-| | Metronome | Uncommon | Increases Strength for each sequential Attack played. Playing a Non-Attack card resets the bonus to 0. |
-| | Mysterious Pyramids | Uncommon | Upon pickup, choose two cards. Whenever you draw one of these cards, draw the other. |
-| | Peanut Butter | Uncommon | At the start of each combat, gain 8 Temporary HP. |
-| | Sphere of Dissonance | Uncommon | At the start of each combat, apply 3 Vulnerable to a random enemy. Synergy: Juzu Bracelet. |
-| | Tin Flute | Uncommon | At the end of this run, choose one card in your deck. You start your next run with that card in your deck. |
-| | Astral Hammer | Rare | Whenever you play an Attack, reduce its cost by 1 for the rest of combat. Playing an Attack that costs 0 Exhausts it. |
-| | Bundle of Herbs | Rare | Right click during combat to activate. Lose 1 charge, gain 3 Regen. Whenever you enter a Rest Site, add 2 charges. Starts with 2 charges. |
-| | Curious Feather | Rare | Whenever you play a Power, gain 1 Strength. |
-| | Fun Fungus | Rare | If you do not play any Attacks during your turn, heal 5 HP at the start of your next turn. |
-| | Glazed Torus | Rare | Gain 1 Strength at the end of each of your odd numbered turns. |
-| | Herbal Paste| Rare | Start each combat with 3 Regen. Regen can go negative. |
-| | Medical Manual | Rare | Exhaust the first Status Drawn each turn. Synergy: Medical Kit. |
-| | Short Range Teleporter | Rare | You may skip rooms, instead entering a room two floors away. Has 2 charges. Kill Bosses or Elites to regain charges. |
-| | Spice | Rare | Upon pickup, raise you Max HP by 9. Draw 1 additional card each turn. Warning: Highly addictive! |
-| | Zylophone | Rare | Upon pickup, choose a 0 or 1 cost card. This card now costs X, applying its effect X times when played. |
+| ![](https://media.githubusercontent.com/media/kiooeht/Hubris/master/src/main/resources/hubrisAssets/images/relics/oldNail.png) | Old Nail | Common | Perhaps it can be reforged... |
+| ![](https://media.githubusercontent.com/media/kiooeht/Hubris/master/src/main/resources/hubrisAssets/images/relics/bottledRain.png) | Bottled Rain | Uncommon | Upon pickup, choose a card. This card will always Retain. |
+| ![](https://media.githubusercontent.com/media/kiooeht/Hubris/master/src/main/resources/hubrisAssets/images/relics/crystalStatue.png) | Crystal Statue | Uncommon | Gain 1 Energy at the start of each turn. Breaks after you take 20 unblocked Attack damage. |
+| ![](https://media.githubusercontent.com/media/kiooeht/Hubris/master/src/main/resources/hubrisAssets/images/relics/disguiseKit.png) | Cunning Disguise | Uncommon | Upon pickup, choose another character. On future Card Reward screens you have 1 additional card to choose from that will be from that character. |
+| ![](https://media.githubusercontent.com/media/kiooeht/Hubris/master/src/main/resources/hubrisAssets/images/relics/ductTape.png) | Duct Tape | Uncommon | Upon pickup, choose 2 cards and combine them. |
+| ![](https://media.githubusercontent.com/media/kiooeht/Hubris/master/src/main/resources/hubrisAssets/images/relics/metronome.png) | Metronome | Uncommon | Increases Strength for each sequential Attack played. Playing a Non-Attack card resets the bonus to 0. |
+| ![](https://media.githubusercontent.com/media/kiooeht/Hubris/master/src/main/resources/hubrisAssets/images/relics/pyramids.png) | Mysterious Pyramids | Uncommon | Upon pickup, choose two cards. Whenever you draw one of these cards, draw the other. |
+| ![](https://media.githubusercontent.com/media/kiooeht/Hubris/master/src/main/resources/hubrisAssets/images/relics/peanutButter.png) | Peanut Butter | Uncommon | At the start of each combat, gain 8 Temporary HP. |
+| ![](https://media.githubusercontent.com/media/kiooeht/Hubris/master/src/main/resources/hubrisAssets/images/relics/sphereOfDissonance.png) | Sphere of Dissonance | Uncommon | At the start of each combat, apply 3 Vulnerable to a random enemy. Synergy: Juzu Bracelet. |
+| ![](https://media.githubusercontent.com/media/kiooeht/Hubris/master/src/main/resources/hubrisAssets/images/relics/tinFlute.png) | Tin Flute | Uncommon | At the end of this run, choose one card in your deck. You start your next run with that card in your deck. |
+| ![](https://media.githubusercontent.com/media/kiooeht/Hubris/master/src/main/resources/hubrisAssets/images/relics/astralHammer.png) | Astral Hammer | Rare | Whenever you play an Attack, reduce its cost by 1 for the rest of combat. Playing an Attack that costs 0 Exhausts it. |
+| ![](https://media.githubusercontent.com/media/kiooeht/Hubris/master/src/main/resources/hubrisAssets/images/relics/bundleOfHerbs.png) | Bundle of Herbs | Rare | Right click during combat to activate. Lose 1 charge, gain 3 Regen. Whenever you enter a Rest Site, add 2 charges. Starts with 2 charges. |
+| ![](https://media.githubusercontent.com/media/kiooeht/Hubris/master/src/main/resources/hubrisAssets/images/relics/curiousFeather.png) | Curious Feather | Rare | Whenever you play a Power, gain 1 Strength. |
+| ![](https://media.githubusercontent.com/media/kiooeht/Hubris/master/src/main/resources/hubrisAssets/images/relics/funFungus.png) | Fun Fungus | Rare | If you do not play any Attacks during your turn, heal 5 HP at the start of your next turn. |
+| ![](https://media.githubusercontent.com/media/kiooeht/Hubris/master/src/main/resources/hubrisAssets/images/relics/glazedTorus.png) | Glazed Torus | Rare | Gain 1 Strength at the end of each of your odd numbered turns. |
+| ![](https://media.githubusercontent.com/media/kiooeht/Hubris/master/src/main/resources/hubrisAssets/images/relics/herbalPaste.png) | Herbal Paste| Rare | Start each combat with 3 Regen. Regen can go negative. |
+| ![](https://media.githubusercontent.com/media/kiooeht/Hubris/master/src/main/resources/hubrisAssets/images/relics/medicalManual.png) | Medical Manual | Rare | Exhaust the first Status Drawn each turn. Synergy: Medical Kit. |
+| ![](https://media.githubusercontent.com/media/kiooeht/Hubris/master/src/main/resources/hubrisAssets/images/relics/shortRangeTeleporter.png) | Short Range Teleporter | Rare | You may skip rooms, instead entering a room two floors away. Has 2 charges. Kill Bosses or Elites to regain charges. |
+| ![](https://media.githubusercontent.com/media/kiooeht/Hubris/master/src/main/resources/hubrisAssets/images/relics/spice.png) | Spice | Rare | Upon pickup, raise you Max HP by 9. Draw 1 additional card each turn. Warning: Highly addictive! |
+| ![](https://media.githubusercontent.com/media/kiooeht/Hubris/master/src/main/resources/hubrisAssets/images/relics/zylophone.png) | Zylophone | Rare | Upon pickup, choose a 0 or 1 cost card. This card now costs X, applying its effect X times when played. |
 
 ## Defect
 
 | Image | Name | Rarity | Description |
 | ----- | ---- | ------ | ----------- |
-| | Ball of Yels | Common | Whenever you Channel a Lightning, trigger its passive ability. |
-| | RGB Lights | Uncommon | Every time you Evoke 3 Orbs in a single turn, Evoke the third Orb 2 times. |
+| ![](https://media.githubusercontent.com/media/kiooeht/Hubris/master/src/main/resources/hubrisAssets/images/relics/ballOfYels.png) | Ball of Yels | Common | Whenever you Channel a Lightning, trigger its passive ability. |
+| ![](https://media.githubusercontent.com/media/kiooeht/Hubris/master/src/main/resources/hubrisAssets/images/relics/rgbLights.png) | RGB Lights | Uncommon | Every time you Evoke 3 Orbs in a single turn, Evoke the third Orb 2 times. |
 
 ## Boss
 
 | Image | Name | Rarity | Description |
 | ----- | ---- | ------ | ----------- |
-| | Backtick | Boss | Upon pickup, choose any non-boss non-event relic to obtain. |
-| | Black Hole | Boss | All cards cost 0. Any card entering your discard pile is exhausted. |
-| | Cracked Hourglass | Boss | Gain 1 Energy at the start of each turn. If any battle takes longer than 5 minutes, you die. |
-| | Hollow Soul | Boss | When you would die in combat, immediately restart the fight with 10% Max HP. Regain your original Max HP and recharge this relic if you win the fight. |
-| | Scarier Mask | Boss | The weakest enemy flees at the beginning of multi-enemy fights. |
-| | Stopwatch | Boss | Right click during combat to activate. Lose 1 charge. At the end of your turn, immediately start another turn. Energy and Block are maintained between these turns. Starts with 6 charges. |
-| | Virtuous Blindfold | Boss | Gain 1 Energy at the start of each turn. You can no longer see the entire map. |
+| ![](https://media.githubusercontent.com/media/kiooeht/Hubris/master/src/main/resources/hubrisAssets/images/relics/backtick.png) | Backtick | Boss | Upon pickup, choose any non-boss non-event relic to obtain. |
+| ![](https://media.githubusercontent.com/media/kiooeht/Hubris/master/src/main/resources/hubrisAssets/images/relics/blackhole.png) | Black Hole | Boss | All cards cost 0. Any card entering your discard pile is exhausted. |
+| ![](https://media.githubusercontent.com/media/kiooeht/Hubris/master/src/main/resources/hubrisAssets/images/relics/crackedHourglass.png) | Cracked Hourglass | Boss | Gain 1 Energy at the start of each turn. If any battle takes longer than 5 minutes, you die. |
+| ![](https://media.githubusercontent.com/media/kiooeht/Hubris/master/src/main/resources/hubrisAssets/images/relics/hollowSoul.png) | Hollow Soul | Boss | When you would die in combat, immediately restart the fight with 10% Max HP. Regain your original Max HP and recharge this relic if you win the fight. |
+| ![](https://media.githubusercontent.com/media/kiooeht/Hubris/master/src/main/resources/hubrisAssets/images/relics/crystalFace.png) | Scarier Mask | Boss | The weakest enemy flees at the beginning of multi-enemy fights. |
+| ![](https://media.githubusercontent.com/media/kiooeht/Hubris/master/src/main/resources/hubrisAssets/images/relics/stopwatch.png) | Stopwatch | Boss | Right click during combat to activate. Lose 1 charge. At the end of your turn, immediately start another turn. Energy and Block are maintained between these turns. Starts with 6 charges. |
+| ![](https://media.githubusercontent.com/media/kiooeht/Hubris/master/src/main/resources/hubrisAssets/images/relics/virtuousBlindfold.png) | Virtuous Blindfold | Boss | Gain 1 Energy at the start of each turn. You can no longer see the entire map. |
 
 ## Shop
 
 | Image | Name | Rarity | Description |
 | ----- | ---- | ------ | ----------- |
-| | Empty Bottle | Shop | Potions may be used twice. |
+| ![](https://media.githubusercontent.com/media/kiooeht/Hubris/master/src/main/resources/hubrisAssets/images/relics/emptyBottle.png) | Empty Bottle | Shop | Potions may be used twice. |
 
 ## Event
 
 | Image | Name | Rarity | Description |
 | ----- | ---- | ------ | ----------- |
-| | Bottled Heart | Event | Upon pickup, this relic gains charge equal to half your Max HP and your Max HP is reduced to 1. Start each combat with Temporary HP equal to this relic's charge. Any changes to Max HP affect this instead. Synergy: Necronomicon. |
-| | Runic Icosahedron | Event | Once per combat, you may roll the Icosahedron. |
+| ![](https://media.githubusercontent.com/media/kiooeht/Hubris/master/src/main/resources/hubrisAssets/images/relics/bottledHeart.png) | Bottled Heart | Event | Upon pickup, this relic gains charge equal to half your Max HP and your Max HP is reduced to 1. Start each combat with Temporary HP equal to this relic's charge. Any changes to Max HP affect this instead. Synergy: Necronomicon. |
+| ![](https://media.githubusercontent.com/media/kiooeht/Hubris/master/src/main/resources/hubrisAssets/images/relics/icosahedron.png) | Runic Icosahedron | Event | Once per combat, you may roll the Icosahedron. |
 
 ## Secret
 
@@ -68,6 +68,6 @@
 
 | Image | Name | Rarity | Mod | Description |
 | ----- | ---- | ------ | --- | ----------- |
-| | Dusty Cowl | Common | FruityMod | Whenever an Ethereal card is Exhausted, gain 3 Block. |
-| | Clockwork Cow | Uncommon | The Construct | Cards can cycle one additional time per turn. |
-| | Möbius Coin | Uncommon | Infinite Spire | Gain an additional 50 Gold every time you complete a quest. |
+| ![](https://media.githubusercontent.com/media/kiooeht/Hubris/master/src/main/resources/hubrisAssets/images/relics/dustyCowl.png) | Dusty Cowl | Common | FruityMod | Whenever an Ethereal card is Exhausted, gain 3 Block. |
+| ![](https://media.githubusercontent.com/media/kiooeht/Hubris/master/src/main/resources/hubrisAssets/images/relics/clockworkCow.png) | Clockwork Cow | Uncommon | The Construct | Cards can cycle one additional time per turn. |
+| ![](https://media.githubusercontent.com/media/kiooeht/Hubris/master/src/main/resources/hubrisAssets/images/relics/mobiusCoin.png) | Möbius Coin | Uncommon | Infinite Spire | Gain an additional 50 Gold every time you complete a quest. |
