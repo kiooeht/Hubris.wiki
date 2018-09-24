@@ -62,3 +62,12 @@
 | | ??? | Special | ??? |
 | | ??? | Special | ??? |
 | | ??? | Special | ??? |
+
+## Crossover
+
+
+| Image | Name | Rarity | Mod | Description |
+| ----- | ---- | ------ | --- | ----------- |
+| | Dusty Cowl | Common | FruityMod | Whenever an Ethereal card is Exhausted, gain 3 Block. |
+| | Clockwork Cow | Uncommon | The Construct | Cards can cycle one additional time per turn. |
+| | Möbius Coin | Uncommon | Infinite Spire | Gain an additional 50 Gold every time you complete a quest. |
