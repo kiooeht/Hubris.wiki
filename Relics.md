@@ -59,9 +59,9 @@
 
 | Image | Name | Rarity | Description |
 | ----- | ---- | ------ | ----------- |
-| | ??? | Special | ??? |
-| | ??? | Special | ??? |
-| | ??? | Special | ??? |
+| ![](https://media.githubusercontent.com/media/kiooeht/Hubris/develop/src/main/resources/hubrisAssets/images/relics/outline/deadTorchSecret.png) | ??? | Special | ??? |
+| ![](https://media.githubusercontent.com/media/kiooeht/Hubris/develop/src/main/resources/hubrisAssets/images/relics/outline/niceRugSecret.png) | ??? | Special | ??? |
+| ![](https://media.githubusercontent.com/media/kiooeht/Hubris/develop/src/main/resources/hubrisAssets/images/relics/outline/test447Secret.png) | ??? | Special | ??? |
 
 ## Crossover
 
