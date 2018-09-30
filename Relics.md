@@ -21,7 +21,7 @@
 | ![](https://media.githubusercontent.com/media/kiooeht/Hubris/master/src/main/resources/hubrisAssets/images/relics/herbalPaste.png) | Herbal Paste| Rare | Start each combat with 3 Regen. Regen can go negative. |
 | ![](https://media.githubusercontent.com/media/kiooeht/Hubris/master/src/main/resources/hubrisAssets/images/relics/medicalManual.png) | Medical Manual | Rare | Exhaust the first Status Drawn each turn. Synergy: Medical Kit. |
 | ![](https://media.githubusercontent.com/media/kiooeht/Hubris/master/src/main/resources/hubrisAssets/images/relics/shortRangeTeleporter.png) | Short Range Teleporter | Rare | You may skip rooms, instead entering a room two floors away. Has 2 charges. Kill Bosses or Elites to regain charges. |
-| ![](https://media.githubusercontent.com/media/kiooeht/Hubris/master/src/main/resources/hubrisAssets/images/relics/spice.png) | Spice | Rare | Upon pickup, raise you Max HP by 9. Draw 1 additional card each turn. Warning: Highly addictive! |
+| ![](https://media.githubusercontent.com/media/kiooeht/Hubris/master/src/main/resources/hubrisAssets/images/relics/spice.png) | Spice | Rare | Upon pickup, raise you Max HP by 8. Draw 1 additional card each turn. Warning: Highly addictive! |
 | ![](https://media.githubusercontent.com/media/kiooeht/Hubris/master/src/main/resources/hubrisAssets/images/relics/zylophone.png) | Zylophone | Rare | Upon pickup, choose a 0 or 1 cost card. This card now costs X, applying its effect X times when played. |
 
 ## Defect
