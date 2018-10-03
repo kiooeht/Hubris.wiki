@@ -10,6 +10,7 @@
 | ![](https://media.githubusercontent.com/media/kiooeht/Hubris/master/src/main/resources/hubrisAssets/images/relics/metronome.png) | Metronome | Uncommon | Increases Strength for each sequential Attack played, up to a maximum of 10. Playing a Non-Attack card or losing HP resets the bonus to 0. |
 | ![](https://media.githubusercontent.com/media/kiooeht/Hubris/master/src/main/resources/hubrisAssets/images/relics/pyramids.png) | Mysterious Pyramids | Uncommon | Upon pickup, choose two cards. Whenever you draw one of these cards, draw the other. |
 | ![](https://media.githubusercontent.com/media/kiooeht/Hubris/master/src/main/resources/hubrisAssets/images/relics/peanutButter.png) | Peanut Butter | Uncommon | At the start of each combat, gain 8 Temporary HP. |
+| ![](https://media.githubusercontent.com/media/kiooeht/Hubris/master/src/main/resources/hubrisAssets/images/relics/reverence.png) | Reverence | Uncommon | Right click during combat to activate. Usable once per turn. Play an Attack card from your hand at no cost and Exhaust it. |
 | ![](https://media.githubusercontent.com/media/kiooeht/Hubris/master/src/main/resources/hubrisAssets/images/relics/sphereOfDissonance.png) | Sphere of Dissonance | Uncommon | At the start of each combat, apply 3 Vulnerable to a random enemy. Synergy: Juzu Bracelet. |
 | ![](https://media.githubusercontent.com/media/kiooeht/Hubris/master/src/main/resources/hubrisAssets/images/relics/tinFlute.png) | Tin Flute | Uncommon | At the end of this run, choose one card in your deck. You start your next run with that card in your deck. |
 | ![](https://media.githubusercontent.com/media/kiooeht/Hubris/master/src/main/resources/hubrisAssets/images/relics/64BitClover.png) | 64-Bit Clover | Rare | Every 7th normal enemy combat drops a Relic. |
@@ -24,12 +25,23 @@
 | ![](https://media.githubusercontent.com/media/kiooeht/Hubris/master/src/main/resources/hubrisAssets/images/relics/spice.png) | Spice | Rare | Upon pickup, raise you Max HP by 8. Draw 1 additional card each turn. Warning: Highly addictive! |
 | ![](https://media.githubusercontent.com/media/kiooeht/Hubris/master/src/main/resources/hubrisAssets/images/relics/zylophone.png) | Zylophone | Rare | Upon pickup, choose a 0 or 1 cost card. This card now costs X, applying its effect X times when played. |
 
+## Ironclad
+| Image | Name | Rarity | Description |
+| ----- | ---- | ------ | ----------- |
+| ![](https://media.githubusercontent.com/media/kiooeht/Hubris/master/src/main/resources/hubrisAssets/images/relics/ironBody.png) | Iron Body | Uncommon | At the end of your turn, gain Block equal to your Strength. |
+
+## Silent
+| Image | Name | Rarity | Description |
+| ----- | ---- | ------ | ----------- |
+| ![](https://media.githubusercontent.com/media/kiooeht/Hubris/master/src/main/resources/hubrisAssets/images/relics/ancientText.png) | Ancient Text | Common | At the start of each combat, draw 1 additional card, then place 1 card from your hand on the bottom of your draw pile. |
+
 ## Defect
 
 | Image | Name | Rarity | Description |
 | ----- | ---- | ------ | ----------- |
 | ![](https://media.githubusercontent.com/media/kiooeht/Hubris/master/src/main/resources/hubrisAssets/images/relics/ballOfYels.png) | Ball of Yels | Common | Whenever you Channel a Lightning, trigger its passive ability. |
 | ![](https://media.githubusercontent.com/media/kiooeht/Hubris/master/src/main/resources/hubrisAssets/images/relics/rgbLights.png) | RGB Lights | Uncommon | Every time you Evoke 3 Orbs in a single turn, Evoke the third Orb 2 times. |
+| ![](https://media.githubusercontent.com/media/kiooeht/Hubris/master/src/main/resources/hubrisAssets/images/relics/softwareUpdate.png) | Software Update | Uncommon | Increase your maximum Orb capacity to 15. |
 
 ## Boss
 
@@ -41,6 +53,7 @@
 | ![](https://media.githubusercontent.com/media/kiooeht/Hubris/master/src/main/resources/hubrisAssets/images/relics/hollowSoul.png) | Hollow Soul | Boss | When you would die in combat, immediately restart the fight with 10% Max HP. Regain your original Max HP and recharge this relic if you win the fight. |
 | ![](https://media.githubusercontent.com/media/kiooeht/Hubris/master/src/main/resources/hubrisAssets/images/relics/crystalFace.png) | Scarier Mask | Boss | The weakest enemy flees at the beginning of multi-enemy fights. |
 | ![](https://media.githubusercontent.com/media/kiooeht/Hubris/master/src/main/resources/hubrisAssets/images/relics/stopwatch.png) | Stopwatch | Boss | *Right click during combat to activate.* Lose 1 charge. At the end of your turn, immediately start another turn. Energy and Block are maintained between these turns. Starts with 6 charges. Only usable once per combat. |
+| ![](https://media.githubusercontent.com/media/kiooeht/Hubris/master/src/main/resources/hubrisAssets/images/relics/terracottaHorce.png) | Terracotta Horce | Boss | Gain 1 Energy at the start of each turn. Raise your Ascension level by 5. |
 | ![](https://media.githubusercontent.com/media/kiooeht/Hubris/master/src/main/resources/hubrisAssets/images/relics/virtuousBlindfold.png) | Virtuous Blindfold | Boss | Gain 1 Energy at the start of each turn. You can no longer see the entire map. |
 
 ## Shop
