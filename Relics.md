@@ -3,6 +3,7 @@
 | Image | Name | Rarity | Description |
 | ----- | ---- | ------ | ----------- |
 | ![](https://media.githubusercontent.com/media/kiooeht/Hubris/master/src/main/resources/hubrisAssets/images/relics/oldNail.png) | Old Nail | Common | Perhaps it can be reforged... |
+| ![](https://media.githubusercontent.com/media/kiooeht/Hubris/master/src/main/resources/hubrisAssets/images/relics/slimyHat.png) | Slimy Hat | Common | Raise your maximum hand size by 2. |
 | ![](https://media.githubusercontent.com/media/kiooeht/Hubris/master/src/main/resources/hubrisAssets/images/relics/bottledRain.png) | Bottled Rain | Uncommon | Upon pickup, choose a card. This card will always Retain. |
 | ![](https://media.githubusercontent.com/media/kiooeht/Hubris/master/src/main/resources/hubrisAssets/images/relics/crystalStatue.png) | Crystal Statue | Uncommon | Gain 1 Energy at the start of each turn. Breaks after you take 20 unblocked Attack damage. |
 | ![](https://media.githubusercontent.com/media/kiooeht/Hubris/master/src/main/resources/hubrisAssets/images/relics/disguiseKit.png) | Cunning Disguise | Uncommon | Upon pickup, choose another character. On future Card Reward screens you have 1 additional card to choose from that will be from that character. |
@@ -51,6 +52,7 @@
 | ![](https://media.githubusercontent.com/media/kiooeht/Hubris/master/src/main/resources/hubrisAssets/images/relics/blackhole.png) | Black Hole | Boss | All cards cost 0. Any card entering your discard pile is exhausted. |
 | ![](https://media.githubusercontent.com/media/kiooeht/Hubris/master/src/main/resources/hubrisAssets/images/relics/crackedHourglass.png) | Cracked Hourglass | Boss | Gain 1 Energy at the start of each turn. If any battle takes longer than 3 minutes, you die. |
 | ![](https://media.githubusercontent.com/media/kiooeht/Hubris/master/src/main/resources/hubrisAssets/images/relics/hollowSoul.png) | Hollow Soul | Boss | When you would die in combat, immediately restart the fight with 10% Max HP. Regain your original Max HP and recharge this relic if you win the fight. |
+| ![](https://media.githubusercontent.com/media/kiooeht/Hubris/master/src/main/resources/hubrisAssets/images/relics/runicObelisk.png) | Runic Obelisk | Boss | Gain 1 Energy at the start of each turn. Lower your maximum hand size by 4. |
 | ![](https://media.githubusercontent.com/media/kiooeht/Hubris/master/src/main/resources/hubrisAssets/images/relics/crystalFace.png) | Scarier Mask | Boss | The weakest enemy flees at the beginning of multi-enemy fights. |
 | ![](https://media.githubusercontent.com/media/kiooeht/Hubris/master/src/main/resources/hubrisAssets/images/relics/stopwatch.png) | Stopwatch | Boss | *Right click during combat to activate.* Lose 1 charge. At the end of your turn, immediately start another turn. Energy and Block are maintained between these turns. Starts with 6 charges. Only usable once per combat. |
 | ![](https://media.githubusercontent.com/media/kiooeht/Hubris/master/src/main/resources/hubrisAssets/images/relics/terracottaHorce.png) | Terracotta Horce | Boss | Gain 1 Energy at the start of each turn. Raise your Ascension level by 5. |
