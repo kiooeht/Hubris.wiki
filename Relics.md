@@ -22,7 +22,6 @@
 | ![](https://media.githubusercontent.com/media/kiooeht/Hubris/master/src/main/resources/hubrisAssets/images/relics/curiousFeather.png) | Curious Feather | Rare | Whenever you play a Power, gain 1 Strength. |
 | ![](https://media.githubusercontent.com/media/kiooeht/Hubris/master/src/main/resources/hubrisAssets/images/relics/funFungus.png) | Fun Fungus | Rare | If you do not play any Attacks during your turn, heal 5 HP at the start of your next turn. |
 | ![](https://media.githubusercontent.com/media/kiooeht/Hubris/master/src/main/resources/hubrisAssets/images/relics/glazedTorus.png) | Glazed Torus | Rare | Gain 1 Strength at the end of each of your odd numbered turns. |
-| ![](https://media.githubusercontent.com/media/kiooeht/Hubris/master/src/main/resources/hubrisAssets/images/relics/herbalPaste.png) | Herbal Paste| Rare | Start each combat with 3 Regen. Regen can go negative. |
 | ![](https://media.githubusercontent.com/media/kiooeht/Hubris/master/src/main/resources/hubrisAssets/images/relics/medicalManual.png) | Medical Manual | Rare | Exhaust the first Status Drawn each turn. Synergy: Medical Kit. |
 | ![](https://media.githubusercontent.com/media/kiooeht/Hubris/master/src/main/resources/hubrisAssets/images/relics/shortRangeTeleporter.png) | Short Range Teleporter | Rare | You may skip rooms, instead entering a room two floors away. Has 2 charges. Kill Bosses or Elites to regain charges. |
 | ![](https://media.githubusercontent.com/media/kiooeht/Hubris/master/src/main/resources/hubrisAssets/images/relics/spice.png) | Spice | Rare | Upon pickup, raise you Max HP by 8. Draw 1 additional card each turn. Warning: Highly addictive! |
@@ -65,6 +64,7 @@
 | Image | Name | Rarity | Description |
 | ----- | ---- | ------ | ----------- |
 | ![](https://media.githubusercontent.com/media/kiooeht/Hubris/master/src/main/resources/hubrisAssets/images/relics/emptyBottle.png) | Empty Bottle | Shop | Potions may be used twice. |
+| ![](https://media.githubusercontent.com/media/kiooeht/Hubris/master/src/main/resources/hubrisAssets/images/relics/herbalPaste.png) | Herbal Paste| Rare | Start each combat with 3 Regen. Regen can go negative. |
 
 ## Event
 
