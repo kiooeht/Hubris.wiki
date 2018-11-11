@@ -2,6 +2,7 @@
 
 | Image | Name | Rarity | Description |
 | ----- | ---- | ------ | ----------- |
+| ![](https://media.githubusercontent.com/media/kiooeht/Hubris/master/src/main/resources/hubrisAssets/images/relics/tenFootPole.png) | 10-Foot Pole | Common | Take 50% less damage outside of combat. <br/> (*With Mimic Mod installed:* You cannot be surprised or caught off-guard by mimics.) |
 | ![](https://media.githubusercontent.com/media/kiooeht/Hubris/master/src/main/resources/hubrisAssets/images/relics/championShield.png) | Champion Shield | Common | While your HP is at or below 50%, you are immune to debuffs from enemies. |
 | ![](https://media.githubusercontent.com/media/kiooeht/Hubris/master/src/main/resources/hubrisAssets/images/relics/oldNail.png) | Old Nail | Common | Perhaps it can be reforged... |
 | ![](https://media.githubusercontent.com/media/kiooeht/Hubris/master/src/main/resources/hubrisAssets/images/relics/slimyHat.png) | Slimy Hat | Common | Raise your maximum hand size by 2. |
@@ -9,6 +10,7 @@
 | ![](https://media.githubusercontent.com/media/kiooeht/Hubris/master/src/main/resources/hubrisAssets/images/relics/bottledRain.png) | Bottled Rain | Uncommon | Upon pickup, choose a card. This card will always Retain. |
 | ![](https://media.githubusercontent.com/media/kiooeht/Hubris/master/src/main/resources/hubrisAssets/images/relics/crystalStatue.png) | Crystal Statue | Uncommon | Gain 1 Energy at the start of each turn. Breaks after you take 20 unblocked Attack damage. |
 | ![](https://media.githubusercontent.com/media/kiooeht/Hubris/master/src/main/resources/hubrisAssets/images/relics/disguiseKit.png) | Cunning Disguise | Uncommon | Upon pickup, choose another character. On future Card Reward screens you have 1 additional card to choose from that will be from that character. |
+| ![](https://media.githubusercontent.com/media/kiooeht/Hubris/master/src/main/resources/hubrisAssets/images/relics/deckOfHolding.png) | Deck of Holding | Uncommon | *Right click during combat to activate. Usable once per combat.* Retain your hand this turn. |
 | ![](https://media.githubusercontent.com/media/kiooeht/Hubris/master/src/main/resources/hubrisAssets/images/relics/ductTape.png) | Duct Tape | Uncommon | Upon pickup, choose 2 cards and combine them. |
 | ![](https://media.githubusercontent.com/media/kiooeht/Hubris/master/src/main/resources/hubrisAssets/images/relics/metronome.png) | Metronome | Uncommon | Increases Strength for each sequential Attack played, up to a maximum of 10. Playing a Non-Attack card or losing HP resets the bonus to 0. |
 | ![](https://media.githubusercontent.com/media/kiooeht/Hubris/master/src/main/resources/hubrisAssets/images/relics/pyramids.png) | Mysterious Pyramids | Uncommon | Upon pickup, choose two cards. Whenever you draw one of these cards, draw the other. |
