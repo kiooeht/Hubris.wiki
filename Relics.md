@@ -25,6 +25,7 @@
 | ![](https://media.githubusercontent.com/media/kiooeht/Hubris/master/src/main/resources/hubrisAssets/images/relics/funFungus.png) | Fun Fungus | Rare | If you do not play any Attacks during your turn, heal 5 HP at the start of your next turn. |
 | ![](https://media.githubusercontent.com/media/kiooeht/Hubris/master/src/main/resources/hubrisAssets/images/relics/glazedTorus.png) | Glazed Torus | Rare | Gain 1 Strength at the end of each of your odd numbered turns. |
 | ![](https://media.githubusercontent.com/media/kiooeht/Hubris/master/src/main/resources/hubrisAssets/images/relics/medicalManual.png) | Medical Manual | Rare | Exhaust the first Status Drawn each turn. Synergy: Medical Kit. |
+| ![](https://media.githubusercontent.com/media/kiooeht/Hubris/master/src/main/resources/hubrisAssets/images/relics/potato.png) | Potato | Rare | During your turn, you are immune to damage. |
 | ![](https://media.githubusercontent.com/media/kiooeht/Hubris/master/src/main/resources/hubrisAssets/images/relics/shortRangeTeleporter.png) | Short Range Teleporter | Rare | You may skip rooms, instead entering a room two floors away. Has 2 charges. Kill Bosses or Elites to regain charges. |
 | ![](https://media.githubusercontent.com/media/kiooeht/Hubris/master/src/main/resources/hubrisAssets/images/relics/spice.png) | Spice | Rare | Upon pickup, raise you Max HP by 8. Draw 1 additional card each turn. Warning: Highly addictive! |
 | ![](https://media.githubusercontent.com/media/kiooeht/Hubris/master/src/main/resources/hubrisAssets/images/relics/zylophone.png) | Zylophone | Rare | Upon pickup, choose a 0 or 1 cost card. This card now costs X, applying its effect X times when played. |
@@ -68,12 +69,20 @@
 | ![](https://media.githubusercontent.com/media/kiooeht/Hubris/master/src/main/resources/hubrisAssets/images/relics/emptyBottle.png) | Empty Bottle | Shop | Potions may be used twice. |
 | ![](https://media.githubusercontent.com/media/kiooeht/Hubris/master/src/main/resources/hubrisAssets/images/relics/herbalPaste.png) | Herbal Paste| Rare | Start each combat with 3 Regen. Regen can go negative. |
 
+## Blood Shop
+| Image | Name | Rarity | Description |
+| ----- | ---- | ------ | ----------- |
+| ![](https://media.githubusercontent.com/media/kiooeht/Hubris/master/src/main/resources/hubrisAssets/images/relics/evacipatedBox.png) | Evacipated Box | Blood Shop | Future Boss chests have 1 additional relic to choose from. |
+| ![](https://media.githubusercontent.com/media/kiooeht/Hubris/master/src/main/resources/hubrisAssets/images/relics/fruitBowl.png) | Fruit Bowl | Blood Shop | Changes to Max HP are increased by 50%. |
+| ![](https://media.githubusercontent.com/media/kiooeht/Hubris/master/src/main/resources/hubrisAssets/images/relics/macrotransactions.png) | Macrotransactions | Blood Shop | *Right click during combat to activate.* Lose 100 Gold. Immediately kill all non-Elite, non-Boss enemies. |
+
 ## Event
 
 | Image | Name | Rarity | Description |
 | ----- | ---- | ------ | ----------- |
 | ![](https://media.githubusercontent.com/media/kiooeht/Hubris/master/src/main/resources/hubrisAssets/images/relics/bottledHeart.png) | Bottled Heart | Event | Upon pickup, this relic gains charge equal to half your Max HP and your Max HP is reduced to 1. Start each combat with Temporary HP equal to this relic's charge. Any changes to Max HP affect this instead. Synergy: Necronomicon. |
 | ![](https://media.githubusercontent.com/media/kiooeht/Hubris/master/src/main/resources/hubrisAssets/images/relics/icosahedron.png) | Runic Icosahedron | Event | *Right click during combat to activate.* Once per combat, you may roll the Icosahedron. |
+| ![](https://media.githubusercontent.com/media/kiooeht/Hubris/master/src/main/resources/hubrisAssets/images/relics/towel.png) | Towel | Event | Future relic rewards from combats and non-Boss chests give you a choice between two relics. |
 
 ## Secret
 
@@ -91,3 +100,4 @@
 | ![](https://media.githubusercontent.com/media/kiooeht/Hubris/master/src/main/resources/hubrisAssets/images/relics/dustyCowl.png) | Dusty Cowl | Common | FruityMod | Whenever an Ethereal card is Exhausted, gain 3 Block. |
 | ![](https://media.githubusercontent.com/media/kiooeht/Hubris/master/src/main/resources/hubrisAssets/images/relics/clockworkCow.png) | Clockwork Cow | Uncommon | The Construct | Cards can cycle one additional time per turn. |
 | ![](https://media.githubusercontent.com/media/kiooeht/Hubris/master/src/main/resources/hubrisAssets/images/relics/mobiusCoin.png) | Möbius Coin | Uncommon | Infinite Spire | Gain an additional 50 Gold every time you complete a quest. |
+| ![](https://media.githubusercontent.com/media/kiooeht/Hubris/master/src/main/resources/hubrisAssets/images/relics/kleinBottle.png) | Klein Bottle | Blood Shop | Infinite Spire | Upon pickup, choose 1 of 3 random Black cards to add to your deck. |
