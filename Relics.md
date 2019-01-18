@@ -100,5 +100,7 @@
 | ----- | ---- | ------ | --- | ----------- |
 | ![](https://media.githubusercontent.com/media/kiooeht/Hubris/master/src/main/resources/hubrisAssets/images/relics/dustyCowl.png) | Dusty Cowl | Common | FruityMod | Whenever an Ethereal card is Exhausted, gain 3 Block. |
 | ![](https://media.githubusercontent.com/media/kiooeht/Hubris/master/src/main/resources/hubrisAssets/images/relics/clockworkCow.png) | Clockwork Cow | Uncommon | The Construct | Cards can cycle one additional time per turn. |
+| ![](https://media.githubusercontent.com/media/kiooeht/Hubris/master/src/main/resources/hubrisAssets/images/relics/foxTail.png) | Fox Tail | Common | The Mystic | Cantrips are always Considered Spells. |
+| ![](https://media.githubusercontent.com/media/kiooeht/Hubris/master/src/main/resources/hubrisAssets/images/relics/madmansSpellBook.png) | Madman's Spell Book | Shop | The Mystic | Reverse Spells and Artes. All Spells are now Artes, all Artes are now Spells. |
 | ![](https://media.githubusercontent.com/media/kiooeht/Hubris/master/src/main/resources/hubrisAssets/images/relics/mobiusCoin.png) | Möbius Coin | Uncommon | Infinite Spire | Gain an additional 50 Gold every time you complete a quest. |
 | ![](https://media.githubusercontent.com/media/kiooeht/Hubris/master/src/main/resources/hubrisAssets/images/relics/kleinBottle.png) | Klein Bottle | Blood Shop | Infinite Spire | Upon pickup, choose 1 of 3 random Black cards to add to your deck. |
