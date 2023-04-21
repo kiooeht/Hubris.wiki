@@ -3,7 +3,6 @@
 | Image | Name | Rarity | Description |
 | ----- | ---- | ------ | ----------- |
 | ![](https://media.githubusercontent.com/media/kiooeht/Hubris/master/src/main/resources/hubrisAssets/images/relics/tenFootPole.png) | 10-Foot Pole | Common | Take 50% less damage outside of combat. <br/> (*With [Mimic Mod](https://github.com/GraysonnG/MimicMod/releases) installed:* You cannot be surprised or caught off-guard by mimics.) |
-| ![](https://media.githubusercontent.com/media/kiooeht/Hubris/master/src/main/resources/hubrisAssets/images/relics/championShield.png) | Champion Shield | Common | While your HP is at or below 50%, you are immune to debuffs from enemies. |
 | ![](https://media.githubusercontent.com/media/kiooeht/Hubris/master/src/main/resources/hubrisAssets/images/relics/oldNail.png) | Old Nail | Common | Perhaps it can be reforged... |
 | ![](https://media.githubusercontent.com/media/kiooeht/Hubris/master/src/main/resources/hubrisAssets/images/relics/slimyHat.png) | Slimy Hat | Common | Raise your maximum hand size by 2. |
 | ![](https://media.githubusercontent.com/media/kiooeht/Hubris/master/src/main/resources/hubrisAssets/images/relics/battleship.png) | Toy Battleship | Common | Whenever you enter a Rest Site, during the next combat the first card played each turn also draws 1 card. |
@@ -33,6 +32,7 @@
 ## Ironclad
 | Image | Name | Rarity | Description |
 | ----- | ---- | ------ | ----------- |
+| ![](https://media.githubusercontent.com/media/kiooeht/Hubris/master/src/main/resources/hubrisAssets/images/relics/championShield.png) | Champion Shield | Common | While your HP is at or below 50%, you are immune to debuffs from enemies. |
 | ![](https://media.githubusercontent.com/media/kiooeht/Hubris/master/src/main/resources/hubrisAssets/images/relics/ironBody.png) | Iron Body | Uncommon | At the end of your turn, gain Block equal to your Strength. |
 
 ## Silent
