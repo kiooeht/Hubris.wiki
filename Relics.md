@@ -104,7 +104,7 @@
 
 ## Deprecated
 
-| Image | Name | Rarity | Mod | Description |
-| ----- | ---- | ------ | --- | ----------- |
+| Image | Name | Rarity | Description |
+| ----- | ---- | ------ | ----------- |
 | ![](https://media.githubusercontent.com/media/kiooeht/Hubris/master/src/main/resources/hubrisAssets/images/relics/shortRangeTeleporter.png) | Short Range Teleporter | Rare | You may skip rooms, instead entering a room two floors away. Has 2 charges. Kill Bosses or Elites to regain charges. |
 | ![](https://media.githubusercontent.com/media/kiooeht/Hubris/master/src/main/resources/hubrisAssets/images/relics/hollowSoul.png) | Hollow Soul | Boss | When you would die in combat, immediately restart the fight with 10% Max HP. Regain your original Max HP and recharge this relic if you win the fight. |
