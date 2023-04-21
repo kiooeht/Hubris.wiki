@@ -25,7 +25,6 @@
 | ![](https://media.githubusercontent.com/media/kiooeht/Hubris/master/src/main/resources/hubrisAssets/images/relics/glazedTorus.png) | Glazed Torus | Rare | Gain 1 Strength at the end of each of your odd numbered turns. |
 | ![](https://media.githubusercontent.com/media/kiooeht/Hubris/master/src/main/resources/hubrisAssets/images/relics/medicalManual.png) | Medical Manual | Rare | Exhaust the first Status Drawn each turn. Synergy: Medical Kit. |
 | ![](https://media.githubusercontent.com/media/kiooeht/Hubris/master/src/main/resources/hubrisAssets/images/relics/potato.png) | Potato | Rare | During your turn, you are immune to damage. |
-| ![](https://media.githubusercontent.com/media/kiooeht/Hubris/master/src/main/resources/hubrisAssets/images/relics/shortRangeTeleporter.png) | Short Range Teleporter | Rare | You may skip rooms, instead entering a room two floors away. Has 2 charges. Kill Bosses or Elites to regain charges. |
 | ![](https://media.githubusercontent.com/media/kiooeht/Hubris/master/src/main/resources/hubrisAssets/images/relics/spice.png) | Spice | Rare | Upon pickup, raise you Max HP by 8. Draw 1 additional card each turn. Warning: Highly addictive! |
 | ![](https://media.githubusercontent.com/media/kiooeht/Hubris/master/src/main/resources/hubrisAssets/images/relics/zylophone.png) | Zylophone | Rare | Upon pickup, choose a 0 or 1 cost card. This card now costs X, applying its effect X times when played. |
 
@@ -33,7 +32,7 @@
 | Image | Name | Rarity | Description |
 | ----- | ---- | ------ | ----------- |
 | ![](https://media.githubusercontent.com/media/kiooeht/Hubris/master/src/main/resources/hubrisAssets/images/relics/championShield.png) | Champion Shield | Common | While your HP is at or below 50%, you are immune to debuffs from enemies. |
-| ![](https://media.githubusercontent.com/media/kiooeht/Hubris/master/src/main/resources/hubrisAssets/images/relics/ironBody.png) | Iron Body | Uncommon | At the end of your turn, gain Block equal to your Strength. |
+| ![](https://media.githubusercontent.com/media/kiooeht/Hubris/master/src/main/resources/hubrisAssets/images/relics/ironBody.png) | Iron Body | Rare | At the end of your turn, gain Block equal to your Strength. |
 
 ## Silent
 | Image | Name | Rarity | Description |
@@ -56,7 +55,6 @@
 | ![](https://media.githubusercontent.com/media/kiooeht/Hubris/master/src/main/resources/hubrisAssets/images/relics/blackhole.png) | Black Hole | Boss | All cards cost 0. Any card entering your discard pile is exhausted. |
 | ![](https://media.githubusercontent.com/media/kiooeht/Hubris/master/src/main/resources/hubrisAssets/images/relics/crackedHourglass.png) | Cracked Hourglass | Boss | Gain 1 Energy at the start of each turn. If any battle takes longer than 3 minutes, you die. |
 | ![](https://media.githubusercontent.com/media/kiooeht/Hubris/master/src/main/resources/hubrisAssets/images/relics/grandSneckoEye.png) | Grand Snecko Eye | Boss | Gain 1 Energy and transform 3 cards at the start of your turn. |
-| ![](https://media.githubusercontent.com/media/kiooeht/Hubris/master/src/main/resources/hubrisAssets/images/relics/hollowSoul.png) | Hollow Soul | Boss | When you would die in combat, immediately restart the fight with 10% Max HP. Regain your original Max HP and recharge this relic if you win the fight. |
 | ![](https://media.githubusercontent.com/media/kiooeht/Hubris/master/src/main/resources/hubrisAssets/images/relics/runicObelisk.png) | Runic Obelisk | Boss | Gain 1 Energy at the start of each turn. Lower your maximum hand size by 4. |
 | ![](https://media.githubusercontent.com/media/kiooeht/Hubris/master/src/main/resources/hubrisAssets/images/relics/crystalFace.png) | Scarier Mask | Boss | The weakest enemy flees at the beginning of multi-enemy fights. |
 | ![](https://media.githubusercontent.com/media/kiooeht/Hubris/master/src/main/resources/hubrisAssets/images/relics/stopwatch.png) | Stopwatch | Boss | *Right click during combat to activate. Usable once per combat.* Lose 1 charge. At the end of your turn, immediately start another turn. Energy and Block are maintained between these turns. Starts with 6 charges. |
@@ -95,7 +93,6 @@
 
 ## Crossover
 
-
 | Image | Name | Rarity | Mod | Description |
 | ----- | ---- | ------ | --- | ----------- |
 | ![](https://media.githubusercontent.com/media/kiooeht/Hubris/master/src/main/resources/hubrisAssets/images/relics/dustyCowl.png) | Dusty Cowl | Common | FruityMod | Whenever an Ethereal card is Exhausted, gain 3 Block. |
@@ -104,3 +101,10 @@
 | ![](https://media.githubusercontent.com/media/kiooeht/Hubris/master/src/main/resources/hubrisAssets/images/relics/madmansSpellBook.png) | Madman's Spell Book | Shop | The Mystic | Reverse Spells and Artes. All Spells are now Artes, all Artes are now Spells. |
 | ![](https://media.githubusercontent.com/media/kiooeht/Hubris/master/src/main/resources/hubrisAssets/images/relics/mobiusCoin.png) | Möbius Coin | Uncommon | Infinite Spire | Gain an additional 50 Gold every time you complete a quest. |
 | ![](https://media.githubusercontent.com/media/kiooeht/Hubris/master/src/main/resources/hubrisAssets/images/relics/kleinBottle.png) | Klein Bottle | Blood Shop | Infinite Spire | Upon pickup, choose 1 of 3 random Black cards to add to your deck. |
+
+## Deprecated
+
+| Image | Name | Rarity | Mod | Description |
+| ----- | ---- | ------ | --- | ----------- |
+| ![](https://media.githubusercontent.com/media/kiooeht/Hubris/master/src/main/resources/hubrisAssets/images/relics/shortRangeTeleporter.png) | Short Range Teleporter | Rare | You may skip rooms, instead entering a room two floors away. Has 2 charges. Kill Bosses or Elites to regain charges. |
+| ![](https://media.githubusercontent.com/media/kiooeht/Hubris/master/src/main/resources/hubrisAssets/images/relics/hollowSoul.png) | Hollow Soul | Boss | When you would die in combat, immediately restart the fight with 10% Max HP. Regain your original Max HP and recharge this relic if you win the fight. |
